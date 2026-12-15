@@ -10,6 +10,11 @@ Notable changes to the babelConnect SDKs, the embedding contract and the agent a
 Every release is listed; one with nothing you can observe says so. The version shown in the
 navbar is the release these pages describe.
 
+## 0.46.4 — 2026-12-15
+
+- Nothing you can observe changed. This release updates the certificate authorities the server
+  trusts for its outgoing connections, removing two that are no longer safe to trust.
+
 ## 0.46.3 — 2026-11-25
 
 - **An ended call no longer comes back for a moment.** A late end report from the phone system for
